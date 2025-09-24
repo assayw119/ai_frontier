@@ -1,0 +1,12 @@
+{
+  "type": "page",
+  "title": "테스트 페이지",
+  "space": {"key": "MAPTEAM"},
+  "ancestors": [{"id": "835271012"}],
+  "body": {
+    "storage": {
+      "value": "<h1>DYMT 프로젝트 테스트</h1><p>API를 통해 생성된 페이지입니다.</p>",
+      "representation": "storage"
+    }
+  }
+}
